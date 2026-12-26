@@ -31,23 +31,11 @@ def render(compact):
                     f'text-anchor="{anchor}" {attrs}>{escape(str(value))}</text>')
 
     scale = 0.59 if compact else 1
-    x, y = (140, 15) if compact else (18, 48)
-    body.append(f'<g transform="translate({x} {y}) scale({scale})" style="white-space:pre" font-weight="bold">')
+    x, y = (150, 26) if compact else (34, 54)
+    body.append(f'<g transform="translate({x} {y}) scale({scale})">')
     for i, line in enumerate(portrait):
-        if line:
-            shades = ["#55738f", "#7494b0", "#a3c4df", "#daeeff"]
-            glyphs = []
-            last = None
-            for char in line:
-                tone = " .:-=+*#%@".index(char) // 3
-                if tone != last:
-                    if last is not None:
-                        glyphs.append("</tspan>")
-                    glyphs.append(f'<tspan fill="{shades[tone]}">')
-                    last = tone
-                glyphs.append(char if char != " " else "&#160;")
-            body.append(f'<text x="0" y="{9*i}" font-size="9.6" textLength="{len(line)*5.55:.2f}" '
-                        f'lengthAdjust="spacingAndGlyphs">{"".join(glyphs)}</tspan></text>')
+        text(0, 18.5 * i, line.replace(" ", "\u00a0"), "#8493a3", 16,
+             attrs=f'textLength="{len(line) * 9.6:.1f}" lengthAdjust="spacingAndGlyphs"')
     body.append("</g>")
 
     y = 364 if compact else 55
