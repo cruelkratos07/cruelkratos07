@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 640px)" srcset="assets/compact.svg">
-  <img width="100%" src="assets/profile.svg" alt="Divya Prakash · IIT Kharagpur · Former software engineering intern at Purplle · Backend systems and ML · Python, C++, C, JavaScript · Codeforces Expert and CodeChef 4-star">
+  <img width="100%" src="assets/profile.svg" alt="ASCII portrait of Divya Prakash · IIT Kharagpur · Former software engineering intern at Purplle · Backend systems and ML · Python, C++, C, JavaScript · Codeforces Expert and CodeChef 4-star">
 </picture>
 
 <p align="center">

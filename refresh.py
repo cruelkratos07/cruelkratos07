@@ -19,7 +19,7 @@ query($login: String!) {
 result = subprocess.check_output(["gh", "api", "graphql", "-f", f"login={user}", "-f", f"query={query}"])
 account = json.loads(result)["data"]["user"]
 activity = account["contributionsCollection"]
-helmet = Path("helmet.txt").read_text().strip("\n").splitlines()
+portrait = Path("portrait.txt").read_text().strip("\n").splitlines()
 
 
 def render(compact):
@@ -30,11 +30,25 @@ def render(compact):
         body.append(f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" '
                     f'text-anchor="{anchor}" {attrs}>{escape(str(value))}</text>')
 
-    step = 8 if compact else 14
-    for i, line in enumerate(helmet):
+    scale = 0.59 if compact else 1
+    x, y = (140, 15) if compact else (18, 48)
+    body.append(f'<g transform="translate({x} {y}) scale({scale})" style="white-space:pre" font-weight="bold">')
+    for i, line in enumerate(portrait):
         if line:
-            text((150 if compact else 26) + (len(line)-len(line.lstrip()))*step*.628, (22 if compact else 46) + step*i,
-                 line.lstrip(), "#91adc5", step, attrs=f'textLength="{len(line.lstrip())*step*.628:.2f}" lengthAdjust="spacingAndGlyphs"')
+            shades = ["#55738f", "#7494b0", "#a3c4df", "#daeeff"]
+            glyphs = []
+            last = None
+            for char in line:
+                tone = " .:-=+*#%@".index(char) // 3
+                if tone != last:
+                    if last is not None:
+                        glyphs.append("</tspan>")
+                    glyphs.append(f'<tspan fill="{shades[tone]}">')
+                    last = tone
+                glyphs.append(char if char != " " else "&#160;")
+            body.append(f'<text x="0" y="{9*i}" font-size="9.6" textLength="{len(line)*5.55:.2f}" '
+                        f'lengthAdjust="spacingAndGlyphs">{"".join(glyphs)}</tspan></text>')
+    body.append("</g>")
 
     y = 364 if compact else 55
 
