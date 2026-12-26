@@ -19,26 +19,18 @@ query($login: String!) {
 result = subprocess.check_output(["gh", "api", "graphql", "-f", f"login={user}", "-f", f"query={query}"])
 account = json.loads(result)["data"]["user"]
 activity = account["contributionsCollection"]
-portrait = Path("portrait.txt").read_text().strip("\n").splitlines()
+wings = Path("wings.txt").read_text().splitlines()
 
 
 def render(compact):
-    width, left, right = (528, 24, 504) if compact else (1024, 466, 988)
+    width, left, right = (528, 24, 504) if compact else (1024, 34, 530)
     body = []
 
     def text(x, y, value, color="#e2edf6", size=18, anchor="start", attrs=""):
         body.append(f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" '
                     f'text-anchor="{anchor}" {attrs}>{escape(str(value))}</text>')
 
-    scale = 0.59 if compact else 1
-    x, y = (150, 26) if compact else (34, 54)
-    body.append(f'<g transform="translate({x} {y}) scale({scale})">')
-    for i, line in enumerate(portrait):
-        text(0, 18.5 * i, line.replace(" ", "\u00a0"), "#8493a3", 16,
-             attrs=f'textLength="{len(line) * 9.6:.1f}" lengthAdjust="spacingAndGlyphs"')
-    body.append("</g>")
-
-    y = 364 if compact else 55
+    y = 42 if compact else 55
 
     def section(title):
         nonlocal y
@@ -74,7 +66,17 @@ def render(compact):
     row("Public repos", account["repositories"]["totalCount"])
     row("Commits / year", activity["totalCommitContributions"])
     row("Contributions / year", activity["contributionCalendar"]["totalContributions"])
-    height = y + 19
+
+    # Keep the figure beside the stats on desktop and below them on narrow screens.
+    x, top, scale = (92, y + 12, 0.84) if compact else (581, 32, 1)
+    body.append(f'<g transform="translate({x} {top}) scale({scale})" text-rendering="geometricPrecision">')
+    for i, line in enumerate(wings):
+        if line:
+            opacity = min(1, 0.2 + (len(wings) - i) / 24)
+            text(0, i * 7.2, line.replace(" ", "\u00a0"), "#e1e3e5", 7.6,
+                 attrs=f'opacity="{opacity:.2f}" textLength="{len(line) * 4.55:.2f}" lengthAdjust="spacingAndGlyphs"')
+    body.append("</g>")
+    height = round(top + scale * len(wings) * 7.2 + 16) if compact else y + 19
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve">
 <title>Divya Prakash · {user}</title>
 <rect width="100%" height="100%" fill="#0d1117"/>

@@ -1,79 +1,127 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 600" width="1024" height="600" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve">
 <title>Divya Prakash · cruelkratos07</title>
 <rect width="100%" height="100%" fill="#0d1117"/>
-<g transform="translate(34 54) scale(1)">
-<text x="0" y="0.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="278.4" lengthAdjust="spacingAndGlyphs">                 --===-----:.</text>
-<text x="0" y="18.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="336.0" lengthAdjust="spacingAndGlyphs">              +===------::::::..  .</text>
-<text x="0" y="37.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="326.4" lengthAdjust="spacingAndGlyphs">            +===------:::::::.. .:</text>
-<text x="0" y="55.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="326.4" lengthAdjust="spacingAndGlyphs">          :++=======--::::::...  -</text>
-<text x="0" y="74.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="336.0" lengthAdjust="spacingAndGlyphs">         +*++==---====---:::::... =</text>
-<text x="0" y="92.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="336.0" lengthAdjust="spacingAndGlyphs">        =++==----===++==----::::..:</text>
-<text x="0" y="111.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="336.0" lengthAdjust="spacingAndGlyphs">        *=---===+*******++==---:..-</text>
-<text x="0" y="129.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="336.0" lengthAdjust="spacingAndGlyphs">        +--=++*#####***++===--::..:</text>
-<text x="0" y="148.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="336.0" lengthAdjust="spacingAndGlyphs">         =**++===+*+=-----=++=-:  .</text>
-<text x="0" y="166.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="326.4" lengthAdjust="spacingAndGlyphs">       :+=:::::--++--:::::-=:.::-.</text>
-<text x="0" y="185.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="336.0" lengthAdjust="spacingAndGlyphs">       +:-==--:=%%#*=--::-=+----::.</text>
-<text x="0" y="203.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="326.4" lengthAdjust="spacingAndGlyphs">        -  +*#%@@%#++*****+++=:-=.</text>
-<text x="0" y="222.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="326.4" lengthAdjust="spacingAndGlyphs">        :=+##%%%##*++=====++++=++:</text>
-<text x="0" y="240.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="316.8" lengthAdjust="spacingAndGlyphs">           %%%#*+*####****+++==*=</text>
-<text x="0" y="259.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="316.8" lengthAdjust="spacingAndGlyphs">           ##***#%%###***++===+=.</text>
-<text x="0" y="277.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="307.2" lengthAdjust="spacingAndGlyphs">           *++====+*****++==--+.</text>
-<text x="0" y="296.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="288.0" lengthAdjust="spacingAndGlyphs">           =**++**####*++==--:</text>
-<text x="0" y="314.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="288.0" lengthAdjust="spacingAndGlyphs">            ***####***+==---+:</text>
-<text x="0" y="333.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="288.0" lengthAdjust="spacingAndGlyphs">             +*##**++==---=++.</text>
-<text x="0" y="351.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="288.0" lengthAdjust="spacingAndGlyphs">              =++==-----==++=:</text>
-<text x="0" y="370.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="307.2" lengthAdjust="spacingAndGlyphs">                #*+=====+**+=. .</text>
-<text x="0" y="388.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="307.2" lengthAdjust="spacingAndGlyphs">           .    **++++****+=:  =</text>
-<text x="0" y="407.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="307.2" lengthAdjust="spacingAndGlyphs">        -:     :#*******+=-.  .+</text>
-<text x="0" y="425.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="316.8" lengthAdjust="spacingAndGlyphs">     :+       =+**####*+=:     :=</text>
-<text x="0" y="444.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="336.0" lengthAdjust="spacingAndGlyphs">   =:        .:*#%###*=:        .-:</text>
-<text x="0" y="462.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="336.0" lengthAdjust="spacingAndGlyphs">  -            *%%##+:            .</text>
-<text x="0" y="481.0" fill="#8493a3" font-size="16" text-anchor="start" textLength="192.0" lengthAdjust="spacingAndGlyphs">               :**+-</text>
-<text x="0" y="499.5" fill="#8493a3" font-size="16" text-anchor="start" textLength="172.8" lengthAdjust="spacingAndGlyphs">                =:</text>
+<text x="34" y="55" fill="#58baff" font-size="19" text-anchor="start" font-weight="bold">cruelkratos07@github</text>
+<path d="M288 49H530" stroke="#354655"/>
+<text x="34" y="92" fill="#ffb455" font-size="18" text-anchor="start" >Name</text>
+<text x="530" y="92" fill="#e2edf6" font-size="18" text-anchor="end" >Divya Prakash</text>
+<path d="M87 89H378" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="121" fill="#ffb455" font-size="18" text-anchor="start" >Campus</text>
+<text x="530" y="121" fill="#e2edf6" font-size="18" text-anchor="end" >IIT Kharagpur</text>
+<path d="M109 118H378" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="150" fill="#ffb455" font-size="18" text-anchor="start" >Degree</text>
+<text x="530" y="150" fill="#e2edf6" font-size="18" text-anchor="end" >B.Tech. Chemical Engineering</text>
+<path d="M109 147H213" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="179" fill="#ffb455" font-size="18" text-anchor="start" >Internship</text>
+<text x="530" y="179" fill="#e2edf6" font-size="18" text-anchor="end" >Software Engineering @ Purplle</text>
+<path d="M153 176H191" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="208" fill="#ffb455" font-size="18" text-anchor="start" >Focus</text>
+<text x="530" y="208" fill="#e2edf6" font-size="18" text-anchor="end" >Backend systems, ML</text>
+<path d="M98 205H312" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="256" fill="#58baff" font-size="19" text-anchor="start" font-weight="bold">~/toolbox</text>
+<path d="M156 250H530" stroke="#354655"/>
+<text x="34" y="293" fill="#ffb455" font-size="18" text-anchor="start" >Languages</text>
+<text x="530" y="293" fill="#e2edf6" font-size="18" text-anchor="end" >Python, C++, C, JavaScript</text>
+<path d="M142 290H235" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="322" fill="#ffb455" font-size="18" text-anchor="start" >Backend</text>
+<text x="530" y="322" fill="#e2edf6" font-size="18" text-anchor="end" >FastAPI, PostgreSQL, Redis</text>
+<path d="M120 319H235" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="351" fill="#ffb455" font-size="18" text-anchor="start" >AI</text>
+<text x="530" y="351" fill="#e2edf6" font-size="18" text-anchor="end" >LangGraph, MCP</text>
+<path d="M65 348H367" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="380" fill="#ffb455" font-size="18" text-anchor="start" >Codeforces</text>
+<text x="530" y="380" fill="#e2edf6" font-size="18" text-anchor="end" >Expert / 1615 peak</text>
+<path d="M153 377H323" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="409" fill="#ffb455" font-size="18" text-anchor="start" >CodeChef</text>
+<text x="530" y="409" fill="#e2edf6" font-size="18" text-anchor="end" >4 stars / 1804 peak</text>
+<path d="M131 406H312" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="457" fill="#58baff" font-size="19" text-anchor="start" font-weight="bold">~/github</text>
+<path d="M144 451H530" stroke="#354655"/>
+<text x="34" y="494" fill="#ffb455" font-size="18" text-anchor="start" >Public repos</text>
+<text x="530" y="494" fill="#e2edf6" font-size="18" text-anchor="end" >6</text>
+<path d="M175 491H510" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="523" fill="#ffb455" font-size="18" text-anchor="start" >Commits / year</text>
+<text x="530" y="523" fill="#e2edf6" font-size="18" text-anchor="end" >43</text>
+<path d="M197 520H499" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="34" y="552" fill="#ffb455" font-size="18" text-anchor="start" >Contributions / year</text>
+<text x="530" y="552" fill="#e2edf6" font-size="18" text-anchor="end" >50</text>
+<path d="M263 549H499" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
+<g transform="translate(581 32) scale(1)" text-rendering="geometricPrecision">
+<text x="0" y="0.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="354.90" lengthAdjust="spacingAndGlyphs">                                                                            :;</text>
+<text x="0" y="7.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="382.20" lengthAdjust="spacingAndGlyphs">      :    J5:                                                               .!   .:</text>
+<text x="0" y="14.4" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="382.20" lengthAdjust="spacingAndGlyphs">     !JG!: ^Y^^~                                                            Y;.^  !Y</text>
+<text x="0" y="21.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="382.20" lengthAdjust="spacingAndGlyphs"> !~~  .~Y5^:  ~!7~                                                          ^:.!:.~;</text>
+<text x="0" y="28.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="382.20" lengthAdjust="spacingAndGlyphs"> :^!Y7. ^Y~G;~:  :!7!                                                       ~!!:;7:^</text>
+<text x="0" y="36.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="382.20" lengthAdjust="spacingAndGlyphs">  .~:~~~^:~J7!7:    :~~^                                                    7^:~;Y5~</text>
+<text x="0" y="43.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="395.85" lengthAdjust="spacingAndGlyphs">:!:!!!YPGY~;~7Y~!      ::^7!~:~!:                                        .:PG&amp;GBP&amp;BGPP.</text>
+<text x="0" y="50.4" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="395.85" lengthAdjust="spacingAndGlyphs"> ~^~!~ .J~~~!!~:~7    : ;~!~^^..!                                       ~YPB5YGGGPP^~PY</text>
+<text x="0" y="57.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="400.40" lengthAdjust="spacingAndGlyphs"> ~!P7~J^..~!! ~!!7^7~~;YY~5~7PY~^~.                                    ~P55BG5JYPY8BGBG5</text>
+<text x="0" y="64.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="404.95" lengthAdjust="spacingAndGlyphs"> .Y!~!:!:!~!:  !~!!.  .   .   .:^:!!!                                 .Y7^55Y~YJ~Y5PPGYY.</text>
+<text x="0" y="72.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="404.95" lengthAdjust="spacingAndGlyphs">:~~55!!?57~7~77Y?~!Y^;?7~~^!7^:!:7: YJJ7:                             !GY?PG5GYJ7PPB&amp;?77;</text>
+<text x="0" y="79.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="404.95" lengthAdjust="spacingAndGlyphs">  ~77~?7757!77~J~!7777Y~!~7P55PJ7555!Y5G5Y.                          .5B8G5YJ55G5YGP577PJ</text>
+<text x="0" y="86.4" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="409.50" lengthAdjust="spacingAndGlyphs"> P?5J!7?~^~~~^!7~^7JJ^^!~Y5Y7~Y77Y~P!Y~Y5Y7   :^^J7YJ~              ;~YGPYPYGYY7PGGPPPGPY?</text>
+<text x="0" y="93.60000000000001" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="409.50" lengthAdjust="spacingAndGlyphs"> :!:7:JPYY~Y77YY?~PY!7Y:57Y7?7!~~5!JY5~PPYP5^55&amp;8&amp;&amp;B8BB?:           ~5G8555YPJP5Y&amp;G&amp;&amp;8BG55</text>
+<text x="0" y="100.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="409.50" lengthAdjust="spacingAndGlyphs">  .^^^YYYJ7~^P!5Y^~^7YY5!~5~~:^~?~~:!^YPJP5B&amp;B88BB&amp;B&amp;&amp;GG55:        !~GP5YYYPP5PYGPPPP5YB5!</text>
+<text x="0" y="108.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="409.50" lengthAdjust="spacingAndGlyphs">  !^YY~Y7~5~Y~~^77^!~:7Y7~Y7Y?~!!~J!:!!7YPG5&amp;G8BG&amp;8GPJ5G5G:        ~7P&amp;B5GPY7PYYYG5~!YYGG.</text>
+<text x="0" y="115.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="409.50" lengthAdjust="spacingAndGlyphs">    ~?5Y~P5&amp;JP55J75:;7!!7~^577~~7~^!7?;?PJ5PYP8GGBPPY75..:~.     .555PGPG555PPP5&amp;5P&amp;GG&amp;BB!</text>
+<text x="0" y="122.4" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="409.50" lengthAdjust="spacingAndGlyphs">      ^:?!JGJ75YY5YY?^!?^7J!YP?7Y?Y?77!!J7?JGY77Y:~.  !7  :J~  .:!GGY:5J?:55YPYP5PP5GG5PY;</text>
+<text x="0" y="129.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="404.95" lengthAdjust="spacingAndGlyphs">       !:~~:.:.~J:^75~^^~J~^~^^~~!J7!^7^P55PBY  ^      !: :J7!:Y55GYPYPG5YGG5YPGG55Y5GBG;</text>
+<text x="0" y="136.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="400.40" lengthAdjust="spacingAndGlyphs">             ::7~^7YJ7Y!?Y!;;J:!!75YJJY~57YYYJ..   ;.      !JY?YPPJJ7YG7YYJJ~~?YP~?Y~PP:</text>
+<text x="0" y="144.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="395.85" lengthAdjust="spacingAndGlyphs">             !~:~YP~^YP~5775YYP7YP555PBPPGGPBPPY5?:.~!     :Y5PBB555P5P5GPYPGGPG&amp;8BPGBG</text>
+<text x="0" y="151.20000000000002" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="395.85" lengthAdjust="spacingAndGlyphs">                !...Y7P5P&amp;GP5GPGG5P8BYBG&amp;PGBBB&amp;BBBP5!     :7YP5GGGPG5P&amp;5GGGGG5BBGG8&amp;&amp;~!</text>
+<text x="0" y="158.4" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="386.75" lengthAdjust="spacingAndGlyphs">                    .!5YBP5P55GPGP5PPGGPG5B&amp;GBGGY5^..   ::!7!!PJG5PGPP5555555GGGPG585</text>
+<text x="0" y="165.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="382.20" lengthAdjust="spacingAndGlyphs">                      :YPP5YB&amp;GGP&amp;PBG5PGY&amp;GGPYGJ~: .:   !^??J~:~::~YP55BP&amp;PPBPPGGG55</text>
+<text x="0" y="172.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="382.20" lengthAdjust="spacingAndGlyphs">                        ~75GB&amp;BB&amp;B&amp;&amp;GB&amp;&amp;GP&amp;PP;:~;J;.: :Y^7;~~~::.^~5GYP8BG&amp;GB8G&amp;&amp;&amp;Y7</text>
+<text x="0" y="180.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="377.65" lengthAdjust="spacingAndGlyphs">                          :~7&amp;G&amp;BBBG8BBB&amp;GB5&amp;~.!P&amp;Y:^?J~!!.         ~JJ&amp;G5&amp;G8&amp;BGY?:</text>
+<text x="0" y="187.20000000000002" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="368.55" lengthAdjust="spacingAndGlyphs">                            .:JGGGG5PB5G5Y5?:.:PP55Y75^ ::  ^     !.~GP&amp;GGBPPGP5^</text>
+<text x="0" y="194.4" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="368.55" lengthAdjust="spacingAndGlyphs">                              :.:YPB5PYG::.::!7PG5Y57!..::.       ! !P&amp;5&amp;75JJP55:</text>
+<text x="0" y="201.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="368.55" lengthAdjust="spacingAndGlyphs">                                .!.:!^Y!:J!.:!PPGPP:...     ..^J!.!.;^YBP55J:~: .</text>
+<text x="0" y="208.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="354.90" lengthAdjust="spacingAndGlyphs">                                  ...:::7.:~PG8GJ:....~~?  ...:!Y::;5GB&amp;&amp;;!...</text>
+<text x="0" y="216.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="268.45" lengthAdjust="spacingAndGlyphs">                                      .Y5YGGPBJ.     :YG7?!</text>
+<text x="0" y="223.20000000000002" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="332.15" lengthAdjust="spacingAndGlyphs">                                      ~P&amp;&amp;BGBG&amp;5GGG55!!.^P5PJ!.!^YY!:::!!</text>
+<text x="0" y="230.4" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="323.05" lengthAdjust="spacingAndGlyphs">                                   ~5&amp;&amp;B&amp;G&amp;GPB&amp;&amp;&amp;BBB&amp;&amp;&amp;G5PG&amp;&amp;PG5BPG&amp;G5J</text>
+<text x="0" y="237.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="327.60" lengthAdjust="spacingAndGlyphs">                                 !Y85&amp;G&amp;B8B88&amp;B5&amp;B8B888BBJ~G888B8BB&amp;BBB!</text>
+<text x="0" y="244.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="323.05" lengthAdjust="spacingAndGlyphs">                              ;YGGP;::!!~5B8B8BP~!~?P5BGB?.?G&amp;&amp;B&amp;BBBBP^</text>
+<text x="0" y="252.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="323.05" lengthAdjust="spacingAndGlyphs">                            ~?PP!. .  . . ;YP8GGPGG^..::!.::PG5G&amp;G55YP!</text>
+<text x="0" y="259.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="327.60" lengthAdjust="spacingAndGlyphs">                          .Y!.5G;.        .YGG&amp;B88GG~.: . .!GGPGP&amp;5!5PG^</text>
+<text x="0" y="266.40000000000003" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="327.60" lengthAdjust="spacingAndGlyphs">                          55PY7P~:         .:GPG&amp;PY7!.   ~5PY5P8BBB&amp;G5B~</text>
+<text x="0" y="273.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="327.60" lengthAdjust="spacingAndGlyphs">                          ~::^.              .:5GB5~. ;5 YPY^P&amp;5P:?YY.!.</text>
+<text x="0" y="280.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="313.95" lengthAdjust="spacingAndGlyphs">                                              .7YP7.!PP.:;Y7:YPG?!:5.</text>
+<text x="0" y="288.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="304.85" lengthAdjust="spacingAndGlyphs">                                                :Y&amp;PJG7:Y!.~GGB5.:J</text>
+<text x="0" y="295.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="304.85" lengthAdjust="spacingAndGlyphs">                                             ~5~.~PG5Y:.~7GP8&amp;&amp;^ !!</text>
+<text x="0" y="302.40000000000003" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="304.85" lengthAdjust="spacingAndGlyphs">                                             Y&amp;!:!G;.!:Y~5G&amp;&amp;&amp;~. .:</text>
+<text x="0" y="309.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="304.85" lengthAdjust="spacingAndGlyphs">                                            ~&amp;7.?^!!!!;?P5BGG;.   .</text>
+<text x="0" y="316.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="304.85" lengthAdjust="spacingAndGlyphs">                                            YP77!..~7~5GYG8&amp;GP7   .</text>
+<text x="0" y="324.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="304.85" lengthAdjust="spacingAndGlyphs">                                            G8G7!~5^!55PGYGBY5^   .</text>
+<text x="0" y="331.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="309.40" lengthAdjust="spacingAndGlyphs">                                           !BG~:Y::GP!5PPYBGY:  :...</text>
+<text x="0" y="338.40000000000003" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="309.40" lengthAdjust="spacingAndGlyphs">                                           7G75~.J&amp;J.P575GP:  ::. ::</text>
+<text x="0" y="345.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="304.85" lengthAdjust="spacingAndGlyphs">                                           YGPY::587:GPPY&amp;G::.:   ^</text>
+<text x="0" y="352.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="304.85" lengthAdjust="spacingAndGlyphs">                                           7GPJ55PY !5PYG&amp;P!.:: .^:</text>
+<text x="0" y="360.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="304.85" lengthAdjust="spacingAndGlyphs">                                          ~PG&amp;PPG^.?575GP55...:. !7</text>
+<text x="0" y="367.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="304.85" lengthAdjust="spacingAndGlyphs">                                          :B&amp;885.~5GGG88&amp;~.!..  ~Y!</text>
+<text x="0" y="374.40000000000003" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="304.85" lengthAdjust="spacingAndGlyphs">                                          .GBBG;?57YPGGGGY::: ..PY!</text>
+<text x="0" y="381.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="300.30" lengthAdjust="spacingAndGlyphs">                                          :B&amp;P!P55PGB&amp;&amp;P5: :.  ~YP</text>
+<text x="0" y="388.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="300.30" lengthAdjust="spacingAndGlyphs">                                           &amp;&amp;5Y5Y&amp;&amp;5&amp;&amp;8;:::. . !&amp;7</text>
+<text x="0" y="396.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="300.30" lengthAdjust="spacingAndGlyphs">                                           ~BY!JY5Y7&amp;8G!: ..   !Y:</text>
+<text x="0" y="403.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="295.75" lengthAdjust="spacingAndGlyphs">                                          ^BB:P7&amp;P&amp;8&amp;!~.::.   ~7Y</text>
+<text x="0" y="410.40000000000003" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.99" textLength="291.20" lengthAdjust="spacingAndGlyphs">                                        :G&amp;G~:7P?P?P&amp;~P^.::  !:!</text>
+<text x="0" y="417.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.95" textLength="291.20" lengthAdjust="spacingAndGlyphs">                                       :&amp;GBBP::7GP5P5Y! .    :..</text>
+<text x="0" y="424.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.91" textLength="282.10" lengthAdjust="spacingAndGlyphs">                                       G8^G&amp;GP5:~YYY~&amp;7.!.: :.</text>
+<text x="0" y="432.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.87" textLength="259.35" lengthAdjust="spacingAndGlyphs">                                      PG85::PG. PY^.;7: :</text>
+<text x="0" y="439.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.82" textLength="282.10" lengthAdjust="spacingAndGlyphs">                                    JPB.:.GP7J!::: .    .:!..:</text>
+<text x="0" y="446.40000000000003" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.78" textLength="273.00" lengthAdjust="spacingAndGlyphs">                                   :&amp;5:!5Y:7!Y!       .^P: !</text>
+<text x="0" y="453.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.74" textLength="268.45" lengthAdjust="spacingAndGlyphs">                                   !&amp;&amp;Y ~P;~ .:;      .:Y..</text>
+<text x="0" y="460.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.70" textLength="259.35" lengthAdjust="spacingAndGlyphs">                                  !5GY7.^:.^::.       .77</text>
+<text x="0" y="468.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.66" textLength="250.25" lengthAdjust="spacingAndGlyphs">                                :&amp;8.5YYP:Y;.. .     :.:</text>
+<text x="0" y="475.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.62" textLength="250.25" lengthAdjust="spacingAndGlyphs">                                &amp;8!.! ;!: .:.    ..  !:</text>
+<text x="0" y="482.40000000000003" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.57" textLength="241.15" lengthAdjust="spacingAndGlyphs">                              !BPG~  ;GY~.!        ..</text>
+<text x="0" y="489.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.53" textLength="245.70" lengthAdjust="spacingAndGlyphs">                              5GB^;?YY.              :</text>
+<text x="0" y="496.8" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.49" textLength="177.45" lengthAdjust="spacingAndGlyphs">                             8P! G!Y~:;</text>
+<text x="0" y="504.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.45" textLength="218.40" lengthAdjust="spacingAndGlyphs">                           .~75::~ .:..        .</text>
+<text x="0" y="511.2" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.41" textLength="168.35" lengthAdjust="spacingAndGlyphs">                           .!~: .:.!.</text>
+<text x="0" y="518.4" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.37" textLength="191.10" lengthAdjust="spacingAndGlyphs">                          ^G  .  . .     :</text>
+<text x="0" y="525.6" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.33" textLength="136.50" lengthAdjust="spacingAndGlyphs">                          .  .</text>
+<text x="0" y="532.8000000000001" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.28" textLength="131.95" lengthAdjust="spacingAndGlyphs">                          : .</text>
+<text x="0" y="540.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="0.24" textLength="141.05" lengthAdjust="spacingAndGlyphs">                         !: : .</text>
 </g>
-<text x="466" y="55" fill="#58baff" font-size="19" text-anchor="start" font-weight="bold">cruelkratos07@github</text>
-<path d="M720 49H988" stroke="#354655"/>
-<text x="466" y="92" fill="#ffb455" font-size="18" text-anchor="start" >Name</text>
-<text x="988" y="92" fill="#e2edf6" font-size="18" text-anchor="end" >Divya Prakash</text>
-<path d="M519 89H836" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="121" fill="#ffb455" font-size="18" text-anchor="start" >Campus</text>
-<text x="988" y="121" fill="#e2edf6" font-size="18" text-anchor="end" >IIT Kharagpur</text>
-<path d="M541 118H836" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="150" fill="#ffb455" font-size="18" text-anchor="start" >Degree</text>
-<text x="988" y="150" fill="#e2edf6" font-size="18" text-anchor="end" >B.Tech. Chemical Engineering</text>
-<path d="M541 147H671" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="179" fill="#ffb455" font-size="18" text-anchor="start" >Internship</text>
-<text x="988" y="179" fill="#e2edf6" font-size="18" text-anchor="end" >Software Engineering @ Purplle</text>
-<path d="M585 176H649" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="208" fill="#ffb455" font-size="18" text-anchor="start" >Focus</text>
-<text x="988" y="208" fill="#e2edf6" font-size="18" text-anchor="end" >Backend systems, ML</text>
-<path d="M530 205H770" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="256" fill="#58baff" font-size="19" text-anchor="start" font-weight="bold">~/toolbox</text>
-<path d="M588 250H988" stroke="#354655"/>
-<text x="466" y="293" fill="#ffb455" font-size="18" text-anchor="start" >Languages</text>
-<text x="988" y="293" fill="#e2edf6" font-size="18" text-anchor="end" >Python, C++, C, JavaScript</text>
-<path d="M574 290H693" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="322" fill="#ffb455" font-size="18" text-anchor="start" >Backend</text>
-<text x="988" y="322" fill="#e2edf6" font-size="18" text-anchor="end" >FastAPI, PostgreSQL, Redis</text>
-<path d="M552 319H693" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="351" fill="#ffb455" font-size="18" text-anchor="start" >AI</text>
-<text x="988" y="351" fill="#e2edf6" font-size="18" text-anchor="end" >LangGraph, MCP</text>
-<path d="M497 348H825" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="380" fill="#ffb455" font-size="18" text-anchor="start" >Codeforces</text>
-<text x="988" y="380" fill="#e2edf6" font-size="18" text-anchor="end" >Expert / 1615 peak</text>
-<path d="M585 377H781" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="409" fill="#ffb455" font-size="18" text-anchor="start" >CodeChef</text>
-<text x="988" y="409" fill="#e2edf6" font-size="18" text-anchor="end" >4 stars / 1804 peak</text>
-<path d="M563 406H770" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="457" fill="#58baff" font-size="19" text-anchor="start" font-weight="bold">~/github</text>
-<path d="M576 451H988" stroke="#354655"/>
-<text x="466" y="494" fill="#ffb455" font-size="18" text-anchor="start" >Public repos</text>
-<text x="988" y="494" fill="#e2edf6" font-size="18" text-anchor="end" >6</text>
-<path d="M607 491H968" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="523" fill="#ffb455" font-size="18" text-anchor="start" >Commits / year</text>
-<text x="988" y="523" fill="#e2edf6" font-size="18" text-anchor="end" >43</text>
-<path d="M629 520H957" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
-<text x="466" y="552" fill="#ffb455" font-size="18" text-anchor="start" >Contributions / year</text>
-<text x="988" y="552" fill="#e2edf6" font-size="18" text-anchor="end" >50</text>
-<path d="M695 549H957" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
 </svg>
