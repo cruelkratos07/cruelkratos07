@@ -41,10 +41,10 @@
 <text x="504" y="481" fill="#e2edf6" font-size="18" text-anchor="end" >6</text>
 <path d="M165 478H484" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="24" y="510" fill="#ffb455" font-size="18" text-anchor="start" >Commits / year</text>
-<text x="504" y="510" fill="#e2edf6" font-size="18" text-anchor="end" >43</text>
+<text x="504" y="510" fill="#e2edf6" font-size="18" text-anchor="end" >44</text>
 <path d="M187 507H473" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="24" y="539" fill="#ffb455" font-size="18" text-anchor="start" >Contributions / year</text>
-<text x="504" y="539" fill="#e2edf6" font-size="18" text-anchor="end" >50</text>
+<text x="504" y="539" fill="#e2edf6" font-size="18" text-anchor="end" >51</text>
 <path d="M253 536H473" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
 <g transform="translate(92 580) scale(0.84)" text-rendering="geometricPrecision">
 <text x="0" y="0.0" fill="#e1e3e5" font-size="7.6" text-anchor="start" opacity="1.00" textLength="354.90" lengthAdjust="spacingAndGlyphs">                                                                            :;</text>
