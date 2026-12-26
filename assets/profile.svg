@@ -71,9 +71,9 @@
 <text x="988" y="494" fill="#e2edf6" font-size="18" text-anchor="end" >6</text>
 <path d="M607 491H968" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="466" y="523" fill="#ffb455" font-size="18" text-anchor="start" >Commits / year</text>
-<text x="988" y="523" fill="#e2edf6" font-size="18" text-anchor="end" >42</text>
+<text x="988" y="523" fill="#e2edf6" font-size="18" text-anchor="end" >43</text>
 <path d="M629 520H957" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="466" y="552" fill="#ffb455" font-size="18" text-anchor="start" >Contributions / year</text>
-<text x="988" y="552" fill="#e2edf6" font-size="18" text-anchor="end" >49</text>
+<text x="988" y="552" fill="#e2edf6" font-size="18" text-anchor="end" >50</text>
 <path d="M695 549H957" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
 </svg>
