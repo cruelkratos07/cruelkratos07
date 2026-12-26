@@ -80,9 +80,9 @@
 <text x="504" y="803" fill="#e2edf6" font-size="18" text-anchor="end" >6</text>
 <path d="M165 800H484" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="24" y="832" fill="#ffb455" font-size="18" text-anchor="start" >Commits / year</text>
-<text x="504" y="832" fill="#e2edf6" font-size="18" text-anchor="end" >40</text>
+<text x="504" y="832" fill="#e2edf6" font-size="18" text-anchor="end" >41</text>
 <path d="M187 829H473" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="24" y="861" fill="#ffb455" font-size="18" text-anchor="start" >Contributions / year</text>
-<text x="504" y="861" fill="#e2edf6" font-size="18" text-anchor="end" >47</text>
+<text x="504" y="861" fill="#e2edf6" font-size="18" text-anchor="end" >48</text>
 <path d="M253 858H473" stroke="#506477" stroke-width="2" stroke-dasharray="2 7"/>
 </svg>
